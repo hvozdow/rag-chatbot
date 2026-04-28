@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+openai
+python-dotenv
+chromadb
+pypdf
+langchain-text-splitters
